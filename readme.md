@@ -12,6 +12,7 @@
 - [OpenSeaMap](https://www.openseamap.org/index.php?id=openseamap&no_cache=1)
 - [AvNav](https://www.wellenvogel.de/software/avnav/docs/beschreibung.html)
 - [Ocean Depth Map - free approximate sea depth chart, not for navigation](https://depth.hertzmc.com/)
+- [Portolea - free guide to anchorages, harbours and marinas worldwide: shelter by wind, seabed, services ashore, clearance; not for navigation](https://portolea.com)
 
 ## Operating Systems
 - [Lysmarine](http://lysmarineos.com/#/)
