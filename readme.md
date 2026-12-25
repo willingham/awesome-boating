@@ -4,6 +4,7 @@
 
 ## Examples, Guides, & Other Resources
 - [Open Boat Projects](https://open-boat-projects.org)
+- [BareboatCost](https://bareboatcost.com/) - Independent bareboat yacht and catamaran charter cost calculator with an open CC BY 4.0 statutory cruising tax, marina tariff, and national park fee dataset across 10 sailing grounds.
 
 ## Charts & Charting Software
 
