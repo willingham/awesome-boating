@@ -4,6 +4,7 @@
 
 ## Examples, Guides, & Other Resources
 - [Open Boat Projects](https://open-boat-projects.org)
+- [boat.vin HIN decoder](https://boat.vin/hin) - free hull identification number lookup: builder, build date, model year and past US/Canada salvage auction listings
 
 ## Charts & Charting Software
 
