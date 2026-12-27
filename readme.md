@@ -46,6 +46,7 @@
 ### AIS
 - [MAIANA: The Open Source AIS Transponder](https://open-boat-projects.org/en/diy-ais-klasse-b-empfaenger-sende/)
 - [AIS-catcher](https://github.com/jvde-github/AIS-catcher)
+- [AISMesh - community network fed by AIS receivers on board or ashore](https://aismesh.com/)
 
 ### Autopilot
 - [ESP32-Evo-Remote-Pilot-NMEA2000](https://github.com/AK-Homberger/ESP32-Evo-Remote-Pilot-NMEA2000)
