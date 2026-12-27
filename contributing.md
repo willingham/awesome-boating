@@ -4,6 +4,16 @@ Thanks for helping boaters find useful tools, projects, and guides.
 We welcome new resources, corrections, and reports of broken links.
 Please follow our [Contributor Code of Conduct](code-of-conduct.md).
 
+## What belongs on the list?
+
+We focus on boating tools, projects, hardware, software, and broad reference
+resources such as cruising guides and marine electronics documentation.
+
+Individual help articles, one-off tutorials, and troubleshooting posts about
+a single issue are out of scope. If an article is part of a broader reference
+collection, link to the collection. If it documents a project, link to the
+project itself.
+
 ## What makes a good addition?
 
 - **Practical value.** Recommend something you have tried or reviewed.
