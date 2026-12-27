@@ -4,6 +4,7 @@
 
 ## Examples, Guides, & Other Resources
 - [Open Boat Projects](https://open-boat-projects.org)
+- [Missing engine hours on a chartplotter](https://marinefs.co/blogs/buying-guides/engine-hours-missing-on-chartplotter) - Trace engine speed and hours messages through a J1939 to NMEA 2000 gateway.
 
 ## Charts & Charting Software
 
