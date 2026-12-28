@@ -53,6 +53,7 @@
 
 ### Power
 - [BatteryMonitor](https://github.com/mrbubble62/BatteryMonitor)
+- [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) - Size a portable generator for onboard loads from running watts plus the single largest motor-start surge.
 
 
 ## Contribute
